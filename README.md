@@ -1,3 +1,3 @@
 # Simple Calculator
 
-A basic calculator.
+A beginner-friendly Python calculator.
