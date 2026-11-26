@@ -1,3 +1,3 @@
 # Simple Calculator
 
-A calculator for everyday arithmetic.
+A beginner-friendly Python calculator for everyday arithmetic.
